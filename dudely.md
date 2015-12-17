@@ -1,4 +1,4 @@
-### dudely ** - is a simple web application template **
+## ... is a simple web application template
 
 ### Features:
 * built-in command-line jetty app server
